@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "OtobüsTakipOtomasyonu/1.0.0": {
+        "runtime": {
+          "OtobüsTakipOtomasyonu.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OtobüsTakipOtomasyonu/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
